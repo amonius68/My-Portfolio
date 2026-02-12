@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amonius Ayman | Data Analyst Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/white_on_trans.png">
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased text-white">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-transparent backdrop-blur-md border-b border-cyan-500/10 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div
+                class="text-2xl font-extrabold bg-gradient-to-r from-cyan-400 to-purple-600 bg-clip-text text-transparent transform transition-transform hover:scale-110">
+                <a href="#hero">Amonius Portfolio</a>
+            </div>
+
+            <!-- Desktop links -->
+            <ul id="navLinks" class="hidden md:flex space-x-8 text-sm font-medium">
+                <li><a href="#hero" class="rounded-full px-2 py-1 hover:text-cyan-400 transition">Home</a></li>
+                <li><a href="#about" class="rounded-full px-2 py-1 hover:text-cyan-400 transition">About</a></li>
+                <li><a href="#skills" class="rounded-full px-2 py-1 hover:text-cyan-400 transition">Skills</a></li>
+                <li><a href="#experience" class="rounded-full px-2 py-1 hover:text-cyan-400 transition">Experience</a>
+                </li>
+                <li><a href="#projects" class="rounded-full px-2 py-1 hover:text-cyan-400 transition">Projects</a></li>
+                <li><a href="#certifications"
+                        class="rounded-full px-2 py-1 hover:text-cyan-400 transition">Certifications</a></li>
+                <li><a href="#contact"
+                        class="px-4 py-2 rounded-full bg-gradient-to-r from-[color:var(--primary)] to-[color:var(--secondary)] text-black font-semibold transition duration-300 hover:shadow-[0_0_20px_rgba(0,20,255,0.4)] hover:-translate-y-1">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Mobile menu button -->
+            <button id="mobileBtn" class="md:hidden text-2xl p-2 rounded-md hover:bg-white/5 transition "
+                aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero"
+        class="min-h-screen flex flex-col md:flex-row-reverse items-center justify-center relative overflow-hidden pt-20 px-6">
+        <div class="hero-bg absolute inset-0 -z-10"></div>
+
+        <!-- Profile Image on the right (larger + animated glow) -->
+        <div class="relative mb-6 md:mb-0 md:ml-10 animate-[fadeInUp_0.8s_ease-out_0.2s_backwards]">
+            <div class="relative w-52 h-52 md:w-72 md:h-72 rounded-full overflow-hidden p-[4px] 
+      bg-[conic-gradient(from_var(--angle),#06b6d4,#7c3aed,#06b6d4)] 
+      animate-spin-slow shadow-[0_0_35px_rgba(0,20,255,0.3)] 
+      before:content-[''] before:absolute before:inset-[4px] 
+      before:bg-[color:var(--bg-color)] before:rounded-full 
+      transition-all duration-300 ease-out hover:scale-105">
+                <img src="assets/my.JPG" alt="Amonius Ayman"
+                    class="absolute inset-[8px] w-[calc(100%-16px)] h-[calc(100%-16px)] rounded-full object-cover shadow-[0_0_25px_rgba(0,212,255,0.5)]" />
+            </div>
+        </div>
+
+        <!-- Text Content (on the left) -->
+        <div class="relative z-10 max-w-2xl text-center md:text-left">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-3 animate-[fadeInUp_0.8s_ease-out]">
+                Hi, I'm <span class="gradient-text">Amonius Ayman</span>
+            </h1>
+            <h2 class="text-gray-400 text-lg md:text-2xl mb-6 animate-[fadeInUp_0.8s_ease-out_0.2s_backwards]">
+                Data Analyst | Business Information Systems
+            </h2>
+            <p
+                class="text-gray-400 max-w-3xl mx-auto mb-8 leading-relaxed animate-[fadeInUp_0.8s_ease-out_0.4s_backwards]">
+                I'm a Business Information Systems graduate with a strong interest in data analysis, business
+                intelligence, and
+                digital transformation. Skilled in Excel, SQL Server, Power BI, Python, and Tableau.
+            </p>
+
+            <div
+                class="flex gap-4 justify-center md:justify-start flex-wrap animate-[fadeInUp_0.8s_ease-out_0.6s_backwards]">
+                <a href="#" onclick="downloadCV(event)"
+                    class="inline-flex items-center gap-3 px-6 py-3 rounded-full font-semibold shadow-md bg-gradient-to-r from-[color:var(--primary)] to-[color:var(--secondary)] text-black transform hover:-translate-y-1 transition duration-300 hover:shadow-[0_0_20px_rgba(0,20,255,0.4)]">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                <a href="#contact"
+                    class="px-6 py-3 rounded-full border-2 border-cyan-400 text-cyan-400 font-semibold hover:bg-cyan-400 hover:text-black transition duration-300 hover:shadow-[0_0_20px_rgba(0,20,255,0.4)] hover:-translate-y-1">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 bg-[var(--darker)]">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 relative">
+                About Me
+                <span class="block w-20 h-1 rounded bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-4"></span>
+            </h2>
+
+            <div class="mx-auto max-w-3xl text-center space-y-6 reveal">
+                <p class="text-gray-400">
+                    I'm a 21-year-old Business Information Systems student based in Cairo, Egypt, with a passion for
+                    turning data into actionable insights. My journey in data analytics began with a curiosity about how
+                    businesses leverage information to make strategic decisions.
+                </p>
+                <p class="text-gray-400">
+                    Through various training programs and certifications, I've developed a strong foundation in data
+                    analysis tools and techniques. From creating interactive dashboards in Power BI to performing
+                    complex data manipulations with Python, I'm constantly expanding my skill set to stay at the
+                    forefront of the data analytics field.
+                </p>
+                <p class="text-gray-400">
+                    I'm looking to apply my analytical and technical skills to support business decisions and gain
+                    professional experience as a Junior Data Analyst. My goal is to help organizations unlock the value
+                    hidden in their data and drive meaningful business outcomes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">
+                Skills & Technologies
+                <span class="block w-20 h-1 rounded bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-4"></span>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Technical Skills -->
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl transform transition hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] reveal">
+                    <h3 class="text-primary-500 flex items-center gap-3 text-xl font-semibold mb-4"
+                        style="color:var(--primary)">
+                        <i class="fas fa-code"></i> Technical Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Excel</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">SQL
+                            Server</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Power
+                            BI</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Python</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Pandas</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">NumPy</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Matplotlib</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Tableau</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Jupyter
+                            Notebook</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">SSMS</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">VS
+                            Code</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">GitHub</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl transform transition hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] reveal">
+                    <h3 class="text-xl font-semibold mb-4" style="color:var(--primary)"><i
+                            class="fas fa-lightbulb mr-2"></i> Soft Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Problem
+                            Solving</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Analytical
+                            Thinking</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Communication</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Teamwork</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Time
+                            Management</span>
+                        <span class="px-3 py-1 rounded-full text-sm"
+                            style="background:rgba(0,212,255,0.08); color:var(--primary); border:1px solid rgba(0,212,255,0.12)">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE / TIMELINE -->
+    <section id="experience" class="py-20 bg-[var(--darker)] relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">
+                Experience & Training
+                <span class="block w-20 h-1 rounded bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-4"></span>
+            </h2>
+
+            <div class="relative">
+                <!-- Vertical timeline line -->
+                <div
+                    class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-[2px] bg-gradient-to-b from-[color:var(--primary)] to-[color:var(--secondary)] opacity-40">
+                </div>
+
+                <div class="space-y-16">
+                    <!-- Item 1 -->
+                    <div class="md:flex md:items-start md:justify-between reveal">
+                        <!-- Left side -->
+                        <div class="md:w-5/12 md:pr-8 ">
+                            <div
+                                class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl shadow-md transform transition hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                                <h3 class="text-lg font-semibold mb-2" style="color:var(--primary)">Introduction to Python</h3>
+                                <div class="text-sm text-purple-400 font-medium mb-3">Aug 2025 – Sep 2025</div>
+                                <p class="text-gray-400">
+                                    Practiced data manipulation using Pandas, NumPy, and Matplotlib. Performed simple
+                                    analyses and created data visualizations to extract meaningful insights from
+                                    datasets.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Dot in center -->
+                        <div class="md:w-2/12 flex justify-center relative">
+                            <div class="w-6 h-6 bg-[var(--primary)] rounded-full border-4 border-[var(--dark)] z-10">
+                            </div>
+                        </div>
+
+                        <!-- Right side empty -->
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="md:flex md:items-start md:justify-between reveal">
+                        <!-- Left empty -->
+                        <div class="md:w-5/12 hidden md:block"></div>
+
+                        <!-- Dot -->
+                        <div class="md:w-2/12 flex justify-center relative">
+                            <div class="w-6 h-6 bg-[var(--primary)] rounded-full border-4 border-[var(--dark)] z-10">
+                            </div>
+                        </div>
+
+                        <!-- Right side -->
+                        <div class="md:w-5/12 md:pl-8">
+                            <div
+                                class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl shadow-md transform transition hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                                <h3 class="text-lg font-semibold mb-2" style="color:var(--primary)">CIB – The Green Leap
+                                    Program</h3>
+                                <div class="text-sm text-purple-400 font-medium mb-3">Jul 2025 – Aug 2025</div>
+                                <p class="text-gray-400">
+                                    Focused on digital transformation and sustainability initiatives. Studied analytics,
+                                    innovation, and business process optimization in the context of sustainable banking.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="md:flex md:items-start md:justify-between reveal">
+                        <!-- Left side -->
+                        <div class="md:w-5/12 md:pr-8">
+                            <div
+                                class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl shadow-md transform transition hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                                <h3 class="text-lg font-semibold mb-2" style="color:var(--primary)">Front-End Internship
+                                    – IT Gate Academy</h3>
+                                <div class="text-sm text-purple-400 font-medium mb-3">Jul 2024 – Aug 2024</div>
+                                <p class="text-gray-400">
+                                    Learned HTML, CSS, and JavaScript fundamentals. Gained valuable experience in
+                                    problem-solving and structured project work while building responsive web
+                                    interfaces.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Dot -->
+                        <div class="md:w-2/12 flex justify-center relative">
+                            <div class="w-6 h-6 bg-[var(--primary)] rounded-full border-4 border-[var(--dark)] z-10">
+                            </div>
+                        </div>
+
+                        <!-- Right empty -->
+                        <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-20 px-6 bg-[color:var(--darker)]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">
+                <span class="gradient-text">My Projects</span>
+            </h2>
+            <p class="text-center text-[color:var(--gray)] mb-12 max-w-2xl mx-auto">
+                Explore my data analysis projects and interactive dashboards showcasing real-world business insights.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Card 1 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(0,212,255,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-[color:var(--primary)]/20 to-[color:var(--secondary)]/20">
+                        <div class="text-6xl opacity-50">📊</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">Sales Dashboard</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Interactive Power BI dashboard analyzing
+                            monthly sales performance and revenue trends.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-[color:var(--primary)]/30 bg-[color:var(--primary)]/10 text-[color:var(--primary)]">Power
+                                BI</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-[color:var(--secondary)]/30 bg-[color:var(--secondary)]/10 text-[color:var(--secondary)]">DAX</span>
+                        </div>
+                        <a href="#"
+                            class="text-[color:var(--primary)] hover:text-[color:var(--secondary)] text-sm font-medium transition">View
+                            Dashboard →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(255,0,255,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-purple-600/20 to-pink-600/20">
+                        <div class="text-6xl opacity-50">📈</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">Marketing Analytics</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Tableau dashboard visualizing campaign
+                            performance, audience reach, and engagement rates.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-400">Tableau</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-400">SQL</span>
+                        </div>
+                        <a href="#" class="text-purple-400 hover:text-pink-400 text-sm font-medium transition">View
+                            Dashboard →</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(255,165,0,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-pink-600/20 to-orange-600/20">
+                        <div class="text-6xl opacity-50">📉</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">Customer Churn Analysis</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Python project using logistic regression to
+                            predict customer churn and key retention factors.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-400">Python</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-orange-500/30 bg-orange-500/10 text-orange-400">Pandas</span>
+                        </div>
+                        <a href="#" class="text-pink-400 hover:text-orange-400 text-sm font-medium transition">View
+                            Project →</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(0,255,255,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-cyan-600/20 to-blue-600/20">
+                        <div class="text-6xl opacity-50">💹</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">Financial Forecasting</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Built forecasting models using Excel and Power
+                            BI to predict revenue and expenses.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10 text-cyan-400">Excel</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-blue-500/30 bg-blue-500/10 text-blue-400">Power
+                                BI</span>
+                        </div>
+                        <a href="#" class="text-cyan-400 hover:text-blue-400 text-sm font-medium transition">View
+                            Dashboard →</a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(0,255,127,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-green-600/20 to-teal-600/20">
+                        <div class="text-6xl opacity-50">📊</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">HR Insights Dashboard</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Analyzed employee turnover and performance
+                            metrics to identify key HR improvement areas.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-green-500/30 bg-green-500/10 text-green-400">Tableau</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-teal-500/30 bg-teal-500/10 text-teal-400">SQL</span>
+                        </div>
+                        <a href="#" class="text-green-400 hover:text-teal-400 text-sm font-medium transition">View
+                            Dashboard →</a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div
+                    class="bg-[color:var(--card-bg)] border border-[rgba(0,212,255,0.08)] rounded-2xl overflow-hidden hover:shadow-[0_0_15px_rgba(147,112,219,0.4)] transition transform hover:-translate-y-1 reveal">
+                    <div
+                        class="h-48 flex items-center justify-center bg-gradient-to-br from-indigo-600/20 to-purple-600/20">
+                        <div class="text-6xl opacity-50">📋</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-[color:var(--primary)]">E-commerce KPIs</h3>
+                        <p class="text-[color:var(--gray)] text-sm mb-4">Comprehensive analysis of e-commerce
+                            performance KPIs using Power BI and SQL data sources.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-400">Power
+                                BI</span>
+                            <span
+                                class="text-xs px-3 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-400">SQL</span>
+                        </div>
+                        <a href="#" class="text-indigo-400 hover:text-purple-400 text-sm font-medium transition">View
+                            Dashboard →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">
+                Certifications
+                <span class="block w-20 h-1 rounded bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-4"></span>
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl text-center reveal hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] transition transform hover:-translate-y-1">
+                    <a href="assets/Coursera QVKON92V1A8Y.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="text-4xl mb-4"><img src="assets/microsoft.png" alt="CERTIFICATION microsoft Power BI Data Analyst"
+                                class="max-w-10 mx-auto"></div>
+                        <h3 class="text-lg font-semibold mb-1" style="color:var(--primary)">Microsoft Power BI Data
+                            Analyst</h3>
+                        <p class="text-gray-400 text-sm">Coursera</p>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl text-center reveal hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] transition transform hover:-translate-y-1">
+                    <a href="https://www.credly.com/org/ibm-skillsbuild/badge/data-fundamentals" target="_blank" rel="noopener noreferrer">
+                        <div class="text-4xl mb-4"><img src="assets/DataFundamentals.png" alt="CERTIFICATION Data Fundamentals IBM SkillsBuild"
+                                class="max-w-10 mx-auto"></div>
+                        <h3 class="text-lg font-semibold mb-1" style="color:var(--primary)">Data Fundamentals</h3>
+                        <p class="text-gray-400 text-sm">IBM SkillsBuild</p>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl text-center reveal hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] transition transform hover:-translate-y-1">
+                    <a href="#certifications">
+                        <div class="text-4xl mb-4"><img src="assets/route.jpg" alt="CERTIFICATION route Data Analysis Diploma"
+                                class="max-w-10 mx-auto"></div>
+                        <h3 class="text-lg font-semibold mb-1" style="color:var(--primary)">Data Analysis Diploma</h3>
+                        <p class="text-gray-400 text-sm">Route Academy</p>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl text-center reveal hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] transition transform hover:-translate-y-1">
+                    <a href="assets/modified_1754621226.pdf" target="_blank" rel="noopener noreferrer">
+                        <div class="text-4xl mb-4"><img src="assets/cib.png" alt="CERTIFICATION cib Commercial International Bank"
+                                class="max-w-10 mx-auto"></div>
+                        <h3 class="text-lg font-semibold mb-1" style="color:var(--primary)">CIB "The Green Leap"
+                            Certificate</h3>
+                        <p class="text-gray-400 text-sm">Commercial International Bank</p>
+                    </a>
+                </div>
+
+                <div
+                    class="bg-[var(--card-bg)] border border-cyan-500/10 p-6 rounded-2xl text-center reveal hover:shadow-[0_0_25px_rgba(0,20,255,0.25)] transition transform hover:-translate-y-1">
+                    <a href="https://www.credly.com/badges/5be52cb1-76a7-42d8-9773-1bc91729a980/public_url"
+                        target="_blank" rel="noopener noreferrer">
+                        <div class="text-4xl mb-4"><img src="assets/responsible-innovation-and-trustworthy-ai.png" alt="CERTIFICATION SAS Responsible Innovation and Trustworthy AI" 
+                                class="max-w-10 mx-auto"></div>
+                        <h3 class="text-lg relative font-semibold mb-1" style="color:var(--primary)">Responsible
+                            Innovation and Trustworthy AI</h3>
+                        <p class="text-gray-400 text-sm">SAS</p>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-[var(--darker)]">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">
+                Get In Touch
+                <span class="block w-20 h-1 rounded bg-gradient-to-r from-cyan-400 to-purple-600 mx-auto mt-4"></span>
+            </h2>
+
+            <div class="items-start">
+                <!-- contact info -->
+                <div class="space-y-6 reveal">
+
+                    <a href="mailto:amonius8businesses@gmail.com" target="_blank"
+                        class="text-white flex items-center gap-4 p-4 bg-[var(--card-bg)] rounded-xl border border-cyan-500/10 hover:translate-x-1 transition hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                        <i class="fas fa-envelope text-cyan-400 text-2xl"></i>
+                        amonius8businesses@gmail.com</a>
+
+                    <a href="https://linkedin.com/in/amonius-ayman-9717b4310/" target="_blank"
+                        class="text-white flex items-center gap-4 p-4 bg-[var(--card-bg)] rounded-xl border border-cyan-500/10 hover:translate-x-1 transition hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                        <i class="fab fa-linkedin text-cyan-400 text-2xl"></i>
+                        LinkedIn Profile</a>
+
+
+                    <a href="https://github.com/amonius68" target="_blank"
+                        class="text-white flex items-center gap-4 p-4 bg-[var(--card-bg)] rounded-xl border border-cyan-500/10 hover:translate-x-1 transition hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                        <i class="fab fa-github text-cyan-400 text-2xl"></i>
+                        GitHub Profile</a>
+
+
+                    <a href="tel:+20122181653"
+                        class="text-white flex items-center gap-4 p-4 bg-[var(--card-bg)] rounded-xl border border-cyan-500/10 hover:translate-x-1 transition hover:shadow-[0_0_25px_rgba(0,20,255,0.25)]">
+                        <i class="fas fa-phone text-cyan-400 text-2xl"></i>
+                        Phone +201223181653</a>
+                </div>
+            </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 bg-[var(--darker)] border-t border-cyan-500/10">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-gray-400 text-sm">&copy; 2025 Amonius Ayman Helmy Mina. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
