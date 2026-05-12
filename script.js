@@ -47,10 +47,10 @@
         // Download CV
         function downloadCV(e) {
             e.preventDefault();
-            const url = 'assets/My CV .pdf';
+            const url = 'assets/Amonius_Ayman_CV.pdf';
             const a = document.createElement('a');
             a.href = url;
-            a.setAttribute('download', 'Amonius-Ayman-CV.pdf');
+            a.setAttribute('download', 'Amonius-Ayman_CV.pdf');
             document.body.appendChild(a);
             a.click();
             a.remove();
